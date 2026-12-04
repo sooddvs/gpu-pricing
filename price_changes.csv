@@ -94,3 +94,4 @@ date,provider,gpu_type,price_tier,previous_date,previous_price_usd,new_price_usd
 2026-11-26,RunPod,B300,on_demand,2026-11-25,8.99,10.49,16.69,UP,global
 2026-11-26,RunPod,B200,on_demand,2026-11-25,7.99,8.99,12.52,UP,global
 2026-11-26,RunPod,B200,36mo,2026-11-25,7.99,8.99,12.52,UP,global
+2026-12-04,RunPod,B300,on_demand,2026-12-03,10.49,9.29,-11.44,DOWN,global
