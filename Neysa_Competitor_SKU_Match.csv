@@ -74,7 +74,7 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 8 x H100 SXM,H100 SXM,8,Ubuntu,,,on_demand,,,,,GCP,Nvidia H100 80GB GPU running in Mumbai,H100 SXM,1,Linux,asia-south1,India,10.1884,964.0,,,26,234,exact,,
 8 x H100 SXM,H100 SXM,8,Ubuntu,,,1mo,2.5918,245.0,1892.0,179000.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 1mo commitment for H100 SXM.
 8 x H100 SXM,H100 SXM,8,Ubuntu,,,6mo,2.4362,230.0,10671.0,1009560.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 6mo commitment for H100 SXM.
-8 x H100 SXM,H100 SXM,8,Ubuntu,,,12mo,2.2901,217.0,20061.0,1897972.0,GCP,Nvidia H100 80GB GPU attached to DWS Defined Duration VMs running in Mumbai,H100 SXM,1,Linux,asia-south1,India,4.2008,397.0,36799.0,3481554.0,26,234,exact,-45.5,
+8 x H100 SXM,H100 SXM,8,Ubuntu,,,12mo,2.2901,217.0,20061.0,1897972.0,GCP,Nvidia H100 80GB GPU attached to DWS Defined Duration VMs running in Mumbai,H100 SXM,1,Linux,asia-south1,India,5.0409,477.0,44158.0,4177815.0,26,234,exact,-54.6,
 8 x H100 SXM,H100 SXM,8,Ubuntu,,,24mo,2.1527,204.0,37715.0,3568188.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 24mo commitment for H100 SXM.
 8 x H100 SXM,H100 SXM,8,Ubuntu,,,36mo,2.0235,191.0,53178.0,5031148.0,GCP,Commitment v1: Nvidia H100 80GB GPU running in Mumbai for 3 Years,H100 SXM,1,Linux,asia-south1,India,4.4719,423.0,117522.0,11118712.0,26,234,exact,-54.8,
 8 x H100 SXM,H100 SXM,8,Ubuntu,,,on_demand,,,,,RunPod,H100 PCIe,H100 SXM,1,Linux,global,global/other,2.89,273.0,,,,,exact,,No India SKU; used global/other region (global).
@@ -122,7 +122,7 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 8 x H200 SXM,H200 SXM,8,Ubuntu,,,on_demand,,,,,GCP,H200 141GB GPU running in Mumbai,H200 SXM,1,Linux,asia-south1,India,11.1741,1057.0,,,28,234,exact,,
 8 x H200 SXM,H200 SXM,8,Ubuntu,,,1mo,2.8813,273.0,2103.0,199000.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 1mo commitment for H200 SXM.
 8 x H200 SXM,H200 SXM,8,Ubuntu,,,6mo,2.7085,256.0,11863.0,1122360.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 6mo commitment for H200 SXM.
-8 x H200 SXM,H200 SXM,8,Ubuntu,,,12mo,2.5459,241.0,22302.0,2110036.0,GCP,H200 141GB GPU attached to DWS Defined Duration VMs running in Mumbai,H200 SXM,1,Linux,asia-south1,India,4.5753,433.0,40080.0,3791934.0,28,234,exact,-44.4,
+8 x H200 SXM,H200 SXM,8,Ubuntu,,,12mo,2.5459,241.0,22302.0,2110036.0,GCP,H200 141GB GPU attached to DWS Defined Duration VMs running in Mumbai,H200 SXM,1,Linux,asia-south1,India,5.4904,519.0,48096.0,4550353.0,28,234,exact,-53.6,
 8 x H200 SXM,H200 SXM,8,Ubuntu,,,24mo,2.3932,226.0,41929.0,3966870.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 24mo commitment for H200 SXM.
 8 x H200 SXM,H200 SXM,8,Ubuntu,,,36mo,2.2496,213.0,59119.0,5593284.0,GCP,Commitment v1: H200 141GB GPU running in Mumbai for 3 Years,H200 SXM,1,Linux,asia-south1,India,4.8996,464.0,128761.0,12182124.0,28,234,exact,-54.1,
 8 x H200 SXM,H200 SXM,8,Ubuntu,,,on_demand,,,,,RunPod,H200 NVL,H200 SXM,1,Linux,global,global/other,3.79,359.0,,,,,exact,,No India SKU; used global/other region (global).
@@ -458,7 +458,7 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,on_demand,4.175,395.0,,,GCP,Nvidia H100 80GB GPU running in Mumbai,H100 SXM,1,Linux,asia-south1,India,10.1884,964.0,,,26,234,exact,-59.0,
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,1mo,2.9682,281.0,2167.0,205000.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 1mo commitment for H100 SXM.
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,6mo,2.7901,264.0,12221.0,1156200.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 6mo commitment for H100 SXM.
-1 x H100 SXM,H100 SXM,1,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,GCP,Nvidia H100 80GB GPU attached to DWS Defined Duration VMs running in Mumbai,H100 SXM,1,Linux,asia-south1,India,4.2008,397.0,36799.0,3481554.0,26,234,exact,-37.6,
+1 x H100 SXM,H100 SXM,1,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,GCP,Nvidia H100 80GB GPU attached to DWS Defined Duration VMs running in Mumbai,H100 SXM,1,Linux,asia-south1,India,5.0409,477.0,44158.0,4177815.0,26,234,exact,-48.0,
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,24mo,2.4653,233.0,43193.0,4086480.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 24mo commitment for H100 SXM.
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,36mo,2.3174,219.0,60902.0,5761944.0,GCP,Commitment v1: Nvidia H100 80GB GPU running in Mumbai for 3 Years,H100 SXM,1,Linux,asia-south1,India,4.4719,423.0,117522.0,11118712.0,26,234,exact,-48.2,
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,on_demand,4.175,395.0,,,RunPod,H100 PCIe,H100 SXM,1,Linux,global,global/other,2.89,273.0,,,,,exact,44.5,No India SKU; used global/other region (global).
@@ -506,7 +506,7 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 2 x H100 SXM,H100 SXM,2,Ubuntu,,,on_demand,4.175,395.0,,,GCP,Nvidia H100 80GB GPU running in Mumbai,H100 SXM,1,Linux,asia-south1,India,10.1884,964.0,,,26,234,exact,-59.0,
 2 x H100 SXM,H100 SXM,2,Ubuntu,,,1mo,2.9682,281.0,2167.0,205000.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 1mo commitment for H100 SXM.
 2 x H100 SXM,H100 SXM,2,Ubuntu,,,6mo,2.7901,264.0,12221.0,1156200.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 6mo commitment for H100 SXM.
-2 x H100 SXM,H100 SXM,2,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,GCP,Nvidia H100 80GB GPU attached to DWS Defined Duration VMs running in Mumbai,H100 SXM,1,Linux,asia-south1,India,4.2008,397.0,36799.0,3481554.0,26,234,exact,-37.6,
+2 x H100 SXM,H100 SXM,2,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,GCP,Nvidia H100 80GB GPU attached to DWS Defined Duration VMs running in Mumbai,H100 SXM,1,Linux,asia-south1,India,5.0409,477.0,44158.0,4177815.0,26,234,exact,-48.0,
 2 x H100 SXM,H100 SXM,2,Ubuntu,,,24mo,2.4653,233.0,43193.0,4086468.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 24mo commitment for H100 SXM.
 2 x H100 SXM,H100 SXM,2,Ubuntu,,,36mo,2.3174,219.0,60902.0,5761926.0,GCP,Commitment v1: Nvidia H100 80GB GPU running in Mumbai for 3 Years,H100 SXM,1,Linux,asia-south1,India,4.4719,423.0,117522.0,11118712.0,26,234,exact,-48.2,
 2 x H100 SXM,H100 SXM,2,Ubuntu,,,on_demand,4.175,395.0,,,RunPod,H100 PCIe,H100 SXM,1,Linux,global,global/other,2.89,273.0,,,,,exact,44.5,No India SKU; used global/other region (global).
@@ -554,7 +554,7 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 4 x H100 SXM,H100 SXM,4,Ubuntu,,,on_demand,4.175,395.0,,,GCP,Nvidia H100 80GB GPU running in Mumbai,H100 SXM,1,Linux,asia-south1,India,10.1884,964.0,,,26,234,exact,-59.0,
 4 x H100 SXM,H100 SXM,4,Ubuntu,,,1mo,2.9682,281.0,2167.0,205000.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 1mo commitment for H100 SXM.
 4 x H100 SXM,H100 SXM,4,Ubuntu,,,6mo,2.7901,264.0,12221.0,1156200.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 6mo commitment for H100 SXM.
-4 x H100 SXM,H100 SXM,4,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,GCP,Nvidia H100 80GB GPU attached to DWS Defined Duration VMs running in Mumbai,H100 SXM,1,Linux,asia-south1,India,4.2008,397.0,36799.0,3481554.0,26,234,exact,-37.6,
+4 x H100 SXM,H100 SXM,4,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,GCP,Nvidia H100 80GB GPU attached to DWS Defined Duration VMs running in Mumbai,H100 SXM,1,Linux,asia-south1,India,5.0409,477.0,44158.0,4177815.0,26,234,exact,-48.0,
 4 x H100 SXM,H100 SXM,4,Ubuntu,,,24mo,2.4653,233.0,43193.0,4086474.0,GCP,,H100 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 24mo commitment for H100 SXM.
 4 x H100 SXM,H100 SXM,4,Ubuntu,,,36mo,2.3174,219.0,60902.0,5761926.0,GCP,Commitment v1: Nvidia H100 80GB GPU running in Mumbai for 3 Years,H100 SXM,1,Linux,asia-south1,India,4.4719,423.0,117522.0,11118712.0,26,234,exact,-48.2,
 4 x H100 SXM,H100 SXM,4,Ubuntu,,,on_demand,4.175,395.0,,,RunPod,H100 PCIe,H100 SXM,1,Linux,global,global/other,2.89,273.0,,,,,exact,44.5,No India SKU; used global/other region (global).
@@ -746,7 +746,7 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,on_demand,4.4921,425.0,,,GCP,H200 141GB GPU running in Mumbai,H200 SXM,1,Linux,asia-south1,India,11.1741,1057.0,,,28,234,exact,-59.8,
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,1mo,3.113,295.0,2272.0,215000.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 1mo commitment for H200 SXM.
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,6mo,2.9262,277.0,12817.0,1212600.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 6mo commitment for H200 SXM.
-1 x H200 SXM,H200 SXM,1,Ubuntu,,,12mo,2.7506,260.0,24096.0,2279688.0,GCP,H200 141GB GPU attached to DWS Defined Duration VMs running in Mumbai,H200 SXM,1,Linux,asia-south1,India,4.5753,433.0,40080.0,3791934.0,28,234,exact,-39.9,
+1 x H200 SXM,H200 SXM,1,Ubuntu,,,12mo,2.7506,260.0,24096.0,2279688.0,GCP,H200 141GB GPU attached to DWS Defined Duration VMs running in Mumbai,H200 SXM,1,Linux,asia-south1,India,5.4904,519.0,48096.0,4550353.0,28,234,exact,-49.9,
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,24mo,2.5856,245.0,45300.0,4285824.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 24mo commitment for H200 SXM.
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,36mo,2.4305,230.0,63873.0,6042996.0,GCP,Commitment v1: H200 141GB GPU running in Mumbai for 3 Years,H200 SXM,1,Linux,asia-south1,India,4.8996,464.0,128761.0,12182124.0,28,234,exact,-50.4,
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,on_demand,4.4921,425.0,,,RunPod,H200 NVL,H200 SXM,1,Linux,global,global/other,3.79,359.0,,,,,exact,18.5,No India SKU; used global/other region (global).
@@ -794,7 +794,7 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 2 x H200 SXM,H200 SXM,2,Ubuntu,,,on_demand,4.4921,425.0,,,GCP,H200 141GB GPU running in Mumbai,H200 SXM,1,Linux,asia-south1,India,11.1741,1057.0,,,28,234,exact,-59.8,
 2 x H200 SXM,H200 SXM,2,Ubuntu,,,1mo,3.113,295.0,2272.0,215000.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 1mo commitment for H200 SXM.
 2 x H200 SXM,H200 SXM,2,Ubuntu,,,6mo,2.9262,277.0,12817.0,1212600.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 6mo commitment for H200 SXM.
-2 x H200 SXM,H200 SXM,2,Ubuntu,,,12mo,2.7506,260.0,24096.0,2279688.0,GCP,H200 141GB GPU attached to DWS Defined Duration VMs running in Mumbai,H200 SXM,1,Linux,asia-south1,India,4.5753,433.0,40080.0,3791934.0,28,234,exact,-39.9,
+2 x H200 SXM,H200 SXM,2,Ubuntu,,,12mo,2.7506,260.0,24096.0,2279688.0,GCP,H200 141GB GPU attached to DWS Defined Duration VMs running in Mumbai,H200 SXM,1,Linux,asia-south1,India,5.4904,519.0,48096.0,4550353.0,28,234,exact,-49.9,
 2 x H200 SXM,H200 SXM,2,Ubuntu,,,24mo,2.5856,245.0,45300.0,4285812.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 24mo commitment for H200 SXM.
 2 x H200 SXM,H200 SXM,2,Ubuntu,,,36mo,2.4305,230.0,63873.0,6042996.0,GCP,Commitment v1: H200 141GB GPU running in Mumbai for 3 Years,H200 SXM,1,Linux,asia-south1,India,4.8996,464.0,128761.0,12182124.0,28,234,exact,-50.4,
 2 x H200 SXM,H200 SXM,2,Ubuntu,,,on_demand,4.4921,425.0,,,RunPod,H200 NVL,H200 SXM,1,Linux,global,global/other,3.79,359.0,,,,,exact,18.5,No India SKU; used global/other region (global).
@@ -842,7 +842,7 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 4 x H200 SXM,H200 SXM,4,Ubuntu,,,on_demand,4.4921,425.0,,,GCP,H200 141GB GPU running in Mumbai,H200 SXM,1,Linux,asia-south1,India,11.1741,1057.0,,,28,234,exact,-59.8,
 4 x H200 SXM,H200 SXM,4,Ubuntu,,,1mo,3.113,295.0,2272.0,215000.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 1mo commitment for H200 SXM.
 4 x H200 SXM,H200 SXM,4,Ubuntu,,,6mo,2.9262,277.0,12817.0,1212600.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 6mo commitment for H200 SXM.
-4 x H200 SXM,H200 SXM,4,Ubuntu,,,12mo,2.7506,260.0,24096.0,2279688.0,GCP,H200 141GB GPU attached to DWS Defined Duration VMs running in Mumbai,H200 SXM,1,Linux,asia-south1,India,4.5753,433.0,40080.0,3791934.0,28,234,exact,-39.9,
+4 x H200 SXM,H200 SXM,4,Ubuntu,,,12mo,2.7506,260.0,24096.0,2279688.0,GCP,H200 141GB GPU attached to DWS Defined Duration VMs running in Mumbai,H200 SXM,1,Linux,asia-south1,India,5.4904,519.0,48096.0,4550353.0,28,234,exact,-49.9,
 4 x H200 SXM,H200 SXM,4,Ubuntu,,,24mo,2.5856,245.0,45300.0,4285812.0,GCP,,H200 SXM,,,,,,,,,,,tier not offered,,GCP does not offer a 24mo commitment for H200 SXM.
 4 x H200 SXM,H200 SXM,4,Ubuntu,,,36mo,2.4305,230.0,63873.0,6042996.0,GCP,Commitment v1: H200 141GB GPU running in Mumbai for 3 Years,H200 SXM,1,Linux,asia-south1,India,4.8996,464.0,128761.0,12182124.0,28,234,exact,-50.4,
 4 x H200 SXM,H200 SXM,4,Ubuntu,,,on_demand,4.4921,425.0,,,RunPod,H200 NVL,H200 SXM,1,Linux,global,global/other,3.79,359.0,,,,,exact,18.5,No India SKU; used global/other region (global).
