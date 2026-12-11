@@ -179,12 +179,12 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 1 x L4,L4,1,Ubuntu,,,12mo,0.638,60.0,5589.0,528732.0,RunPod,,L4,,,,,,,,,,,tier not offered,,RunPod does not offer a 12mo commitment for L4.
 1 x L4,L4,1,Ubuntu,,,24mo,0.5965,56.0,10451.0,988728.0,RunPod,,L4,,,,,,,,,,,tier not offered,,RunPod does not offer a 24mo commitment for L4.
 1 x L4,L4,1,Ubuntu,,,36mo,0.5577,53.0,14657.0,1386684.0,RunPod,L4,L4,1,Linux,global,global/other,0.69,65.0,18133.0,1715582.0,,,exact,-19.2,No India SKU; used global/other region (global).
-1 x L4,L4,1,Ubuntu,,,on_demand,1.1098,105.0,,,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x L4,L4,1,Ubuntu,,,1mo,0.7297,69.0,533.0,50400.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x L4,L4,1,Ubuntu,,,6mo,0.6823,65.0,2989.0,282744.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x L4,L4,1,Ubuntu,,,12mo,0.638,60.0,5589.0,528732.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x L4,L4,1,Ubuntu,,,24mo,0.5965,56.0,10451.0,988728.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x L4,L4,1,Ubuntu,,,36mo,0.5577,53.0,14657.0,1386684.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
+1 x L4,L4,1,Ubuntu,,,on_demand,1.1098,105.0,,,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x L4,L4,1,Ubuntu,,,1mo,0.7297,69.0,533.0,50400.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x L4,L4,1,Ubuntu,,,6mo,0.6823,65.0,2989.0,282744.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x L4,L4,1,Ubuntu,,,12mo,0.638,60.0,5589.0,528732.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x L4,L4,1,Ubuntu,,,24mo,0.5965,56.0,10451.0,988728.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x L4,L4,1,Ubuntu,,,36mo,0.5577,53.0,14657.0,1386684.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer L4. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
 1 x L4,L4,1,Ubuntu,,,on_demand,1.1098,105.0,,,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer L4 or any comparable GPU.
 1 x L4,L4,1,Ubuntu,,,1mo,0.7297,69.0,533.0,50400.0,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer L4 or any comparable GPU.
 1 x L4,L4,1,Ubuntu,,,6mo,0.6823,65.0,2989.0,282744.0,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer L4 or any comparable GPU.
@@ -323,7 +323,7 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 1 x L40S,L40S,1,Ubuntu,,,12mo,1.0633,101.0,9314.0,881220.0,RunPod,,L40S,,,,,,,,,,,tier not offered,,RunPod does not offer a 12mo commitment for L40S.
 1 x L40S,L40S,1,Ubuntu,,,24mo,0.9942,94.0,17418.0,1647888.0,RunPod,,L40S,,,,,,,,,,,tier not offered,,RunPod does not offer a 24mo commitment for L40S.
 1 x L40S,L40S,1,Ubuntu,,,36mo,0.9295,88.0,24428.0,2311164.0,RunPod,L40S,L40S,1,Linux,global,global/other,1.09,103.0,28645.0,2710122.0,,,exact,-14.7,No India SKU; used global/other region (global).
-1 x L40S,L40S,1,Ubuntu,,,on_demand,1.8497,175.0,,,Vultr,,L40S,1,Linux,,global/other,1.5596,148.0,,,16,180,exact,18.6,No India SKU; used global/other region ().
+1 x L40S,L40S,1,Ubuntu,,,on_demand,1.8497,175.0,,,Vultr,,L40S,1,Linux,,global/other,1.671,158.0,,,16,180,exact,10.7,No India SKU; used global/other region ().
 1 x L40S,L40S,1,Ubuntu,,,1mo,1.2162,115.0,888.0,84000.0,Vultr,,L40S,,,,,,,,,,,tier not offered,,Vultr does not offer a 1mo commitment for L40S.
 1 x L40S,L40S,1,Ubuntu,,,6mo,1.1372,108.0,4981.0,471240.0,Vultr,,L40S,,,,,,,,,,,tier not offered,,Vultr does not offer a 6mo commitment for L40S.
 1 x L40S,L40S,1,Ubuntu,,,12mo,1.0633,101.0,9314.0,881220.0,Vultr,,L40S,,,,,,,,,,,tier not offered,,Vultr does not offer a 12mo commitment for L40S.
@@ -467,12 +467,12 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,RunPod,,H100 SXM,,,,,,,,,,,tier not offered,,RunPod does not offer a 12mo commitment for H100 SXM.
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,24mo,2.4653,233.0,43193.0,4086480.0,RunPod,,H100 SXM,,,,,,,,,,,tier not offered,,RunPod does not offer a 24mo commitment for H100 SXM.
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,36mo,2.3174,219.0,60902.0,5761944.0,RunPod,H100 PCIe,H100 SXM,1,Linux,global,global/other,2.89,273.0,75949.0,7185554.0,,,exact,-19.8,No India SKU; used global/other region (global).
-1 x H100 SXM,H100 SXM,1,Ubuntu,,,on_demand,4.175,395.0,,,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 SXM,H100 SXM,1,Ubuntu,,,1mo,2.9682,281.0,2167.0,205000.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 SXM,H100 SXM,1,Ubuntu,,,6mo,2.7901,264.0,12221.0,1156200.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 SXM,H100 SXM,1,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 SXM,H100 SXM,1,Ubuntu,,,24mo,2.4653,233.0,43193.0,4086480.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 SXM,H100 SXM,1,Ubuntu,,,36mo,2.3174,219.0,60902.0,5761944.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
+1 x H100 SXM,H100 SXM,1,Ubuntu,,,on_demand,4.175,395.0,,,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 SXM,H100 SXM,1,Ubuntu,,,1mo,2.9682,281.0,2167.0,205000.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 SXM,H100 SXM,1,Ubuntu,,,6mo,2.7901,264.0,12221.0,1156200.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 SXM,H100 SXM,1,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 SXM,H100 SXM,1,Ubuntu,,,24mo,2.4653,233.0,43193.0,4086480.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 SXM,H100 SXM,1,Ubuntu,,,36mo,2.3174,219.0,60902.0,5761944.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,on_demand,4.175,395.0,,,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer H100 SXM or any comparable GPU.
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,1mo,2.9682,281.0,2167.0,205000.0,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer H100 SXM or any comparable GPU.
 1 x H100 SXM,H100 SXM,1,Ubuntu,,,6mo,2.7901,264.0,12221.0,1156200.0,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer H100 SXM or any comparable GPU.
@@ -611,12 +611,12 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 1 x H100 NVL,H100 NVL,1,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,RunPod,,,,,,,,,,,,,no GPU match,,RunPod does not offer H100 NVL. Nearest: L40S (L40S) at $1.09/GPU/hr (₹103) [global/other region].
 1 x H100 NVL,H100 NVL,1,Ubuntu,,,24mo,2.4653,233.0,43193.0,4086480.0,RunPod,,,,,,,,,,,,,no GPU match,,RunPod does not offer H100 NVL. Nearest: L40S (L40S) at $1.09/GPU/hr (₹103) [global/other region].
 1 x H100 NVL,H100 NVL,1,Ubuntu,,,36mo,2.3174,219.0,60902.0,5761944.0,RunPod,,,,,,,,,,,,,no GPU match,,RunPod does not offer H100 NVL. Nearest: L40S (L40S) at $1.09/GPU/hr (₹103) [global/other region].
-1 x H100 NVL,H100 NVL,1,Ubuntu,,,on_demand,4.175,395.0,,,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 NVL,H100 NVL,1,Ubuntu,,,1mo,2.9682,281.0,2167.0,205000.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 NVL,H100 NVL,1,Ubuntu,,,6mo,2.7901,264.0,12221.0,1156200.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 NVL,H100 NVL,1,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 NVL,H100 NVL,1,Ubuntu,,,24mo,2.4653,233.0,43193.0,4086480.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H100 NVL,H100 NVL,1,Ubuntu,,,36mo,2.3174,219.0,60902.0,5761944.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
+1 x H100 NVL,H100 NVL,1,Ubuntu,,,on_demand,4.175,395.0,,,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 NVL,H100 NVL,1,Ubuntu,,,1mo,2.9682,281.0,2167.0,205000.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 NVL,H100 NVL,1,Ubuntu,,,6mo,2.7901,264.0,12221.0,1156200.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 NVL,H100 NVL,1,Ubuntu,,,12mo,2.6227,248.0,22975.0,2173656.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 NVL,H100 NVL,1,Ubuntu,,,24mo,2.4653,233.0,43193.0,4086480.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H100 NVL,H100 NVL,1,Ubuntu,,,36mo,2.3174,219.0,60902.0,5761944.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H100 NVL. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
 1 x H100 NVL,H100 NVL,1,Ubuntu,,,on_demand,4.175,395.0,,,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer H100 NVL or any comparable GPU.
 1 x H100 NVL,H100 NVL,1,Ubuntu,,,1mo,2.9682,281.0,2167.0,205000.0,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer H100 NVL or any comparable GPU.
 1 x H100 NVL,H100 NVL,1,Ubuntu,,,6mo,2.7901,264.0,12221.0,1156200.0,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer H100 NVL or any comparable GPU.
@@ -755,12 +755,12 @@ neysa_sku,neysa_gpu,neysa_count,neysa_os,neysa_vcpu,neysa_ram_gb,tier,neysa_usd_
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,12mo,2.7506,260.0,24096.0,2279688.0,RunPod,,H200 SXM,,,,,,,,,,,tier not offered,,RunPod does not offer a 12mo commitment for H200 SXM.
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,24mo,2.5856,245.0,45300.0,4285824.0,RunPod,,H200 SXM,,,,,,,,,,,tier not offered,,RunPod does not offer a 24mo commitment for H200 SXM.
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,36mo,2.4305,230.0,63873.0,6042996.0,RunPod,H200 NVL,H200 SXM,1,Linux,global,global/other,3.79,359.0,99601.0,9423270.0,,,exact,-35.9,No India SKU; used global/other region (global).
-1 x H200 SXM,H200 SXM,1,Ubuntu,,,on_demand,4.4921,425.0,,,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H200 SXM,H200 SXM,1,Ubuntu,,,1mo,3.113,295.0,2272.0,215000.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H200 SXM,H200 SXM,1,Ubuntu,,,6mo,2.9262,277.0,12817.0,1212600.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H200 SXM,H200 SXM,1,Ubuntu,,,12mo,2.7506,260.0,24096.0,2279688.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H200 SXM,H200 SXM,1,Ubuntu,,,24mo,2.5856,245.0,45300.0,4285824.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
-1 x H200 SXM,H200 SXM,1,Ubuntu,,,36mo,2.4305,230.0,63873.0,6042996.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.56/GPU/hr (₹148) [global/other region]."
+1 x H200 SXM,H200 SXM,1,Ubuntu,,,on_demand,4.4921,425.0,,,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H200 SXM,H200 SXM,1,Ubuntu,,,1mo,3.113,295.0,2272.0,215000.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H200 SXM,H200 SXM,1,Ubuntu,,,6mo,2.9262,277.0,12817.0,1212600.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H200 SXM,H200 SXM,1,Ubuntu,,,12mo,2.7506,260.0,24096.0,2279688.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H200 SXM,H200 SXM,1,Ubuntu,,,24mo,2.5856,245.0,45300.0,4285824.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
+1 x H200 SXM,H200 SXM,1,Ubuntu,,,36mo,2.4305,230.0,63873.0,6042996.0,Vultr,,,,,,,,,,,,,no GPU match,,"Vultr does not offer H200 SXM. Nearest: L40S (L40S, 16 vCPU, 180GB RAM) at $1.67/GPU/hr (₹158) [global/other region]."
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,on_demand,4.4921,425.0,,,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer H200 SXM or any comparable GPU.
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,1mo,3.113,295.0,2272.0,215000.0,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer H200 SXM or any comparable GPU.
 1 x H200 SXM,H200 SXM,1,Ubuntu,,,6mo,2.9262,277.0,12817.0,1212600.0,Vast.ai,,,,,,,,,,,,,no GPU match,,Vast.ai does not offer H200 SXM or any comparable GPU.
